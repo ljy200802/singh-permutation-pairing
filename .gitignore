@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.pdb
+.venv/
+.DS_Store
